@@ -2,7 +2,7 @@
 
 > HTTP API to help schedule events with friends. For a pre-interview exercise.
 
-Running live at https://eventshuffle.tuukka.net
+~~Running live at https://eventshuffle.tuukka.net~~
 
 ## How to run locally
 
